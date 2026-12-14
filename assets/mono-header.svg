@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Omar Matar - Junior Full-Stack Developer">
+  <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#fff" fill-opacity=".08"/></pattern>
+    <radialGradient id="fadeR" cx="820" cy="165" r="170" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F97316" stop-opacity=".12"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect width="1000" height="330" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="330" fill="#0A0A0A"/>
+    <rect width="1000" height="330" fill="url(#dots)"/>
+    <circle cx="820" cy="165" r="170" fill="url(#fadeR)"/>
+
+    <text x="60" y="72" font-family="'Cascadia Code','Fira Code',Consolas,Menlo,'DejaVu Sans Mono','Courier New',monospace" font-size="12" letter-spacing="3" fill="#737373">01 — PROFILE</text>
+    <text x="60" y="152" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="74" font-weight="800" letter-spacing="-2" fill="#FAFAFA">Omar Matar<tspan fill="#F97316">.</tspan>
+      <animate attributeName="opacity" values="0;1" dur=".8s" fill="freeze"/></text>
+    <text x="62" y="192" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="600" fill="#E5E5E5">Junior Full-Stack Developer</text>
+    <text x="62" y="222" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="16" fill="#A3A3A3">Angular · ASP.NET Core · C# · SQL — B.Sc. Computer Science, University of Jordan</text>
+    <rect x="62" y="240" width="0" height="3" fill="#F97316"><animate attributeName="width" values="0;64" dur="1s" begin=".4s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>
+
+    <g font-family="'Cascadia Code','Fira Code',Consolas,Menlo,'DejaVu Sans Mono','Courier New',monospace" font-size="12" letter-spacing="1" fill="#A3A3A3">
+      <circle cx="66" cy="289" r="4" fill="#F97316"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+      <text x="78" y="293">OPEN TO JUNIOR ROLES</text>
+      <text x="262" y="293" fill="#737373">/</text>
+      <text x="284" y="293">AMMAN, JORDAN</text>
+      <text x="408" y="293" fill="#737373">/</text>
+      <text x="430" y="293">ON GITHUB SINCE 2023</text>
+    </g>
+
+    <g fill="none">
+      <circle cx="820" cy="165" r="46" stroke="#262626"/>
+      <circle cx="820" cy="165" r="78" stroke="#262626"/>
+      <circle cx="820" cy="165" r="112" stroke="#262626"/>
+      <circle cx="820" cy="165" r="95" stroke="#404040" stroke-dasharray="2 7"><animateTransform attributeName="transform" type="rotate" values="0 820 165;360 820 165" dur="40s" repeatCount="indefinite"/></circle>
+    </g>
+    <g><animateTransform attributeName="transform" type="rotate" values="0 820 165;360 820 165" dur="9s" repeatCount="indefinite"/>
+      <circle cx="898" cy="165" r="6" fill="#F97316"/><circle cx="898" cy="165" r="12" fill="#F97316" opacity=".18"/></g>
+    <g><animateTransform attributeName="transform" type="rotate" values="360 820 165;0 820 165" dur="16s" repeatCount="indefinite"/>
+      <circle cx="820" cy="53" r="4" fill="#FAFAFA"/></g>
+    <g><animateTransform attributeName="transform" type="rotate" values="0 820 165;360 820 165" dur="6s" repeatCount="indefinite"/>
+      <circle cx="774" cy="165" r="3" fill="#A3A3A3"/></g>
+    <text x="820" y="173" text-anchor="middle" font-family="'Cascadia Code','Fira Code',Consolas,Menlo,'DejaVu Sans Mono','Courier New',monospace" font-size="22" font-weight="700" fill="#FAFAFA">&lt;/&gt;</text>
+
+    <text x="970" y="40" text-anchor="end" font-family="'Cascadia Code','Fira Code',Consolas,Menlo,'DejaVu Sans Mono','Courier New',monospace" font-size="12" letter-spacing="2" fill="#737373">GITHUB.COM/3MRM6R</text>
+  </g>
+  <rect x=".5" y=".5" width="999" height="329" rx="16" fill="none" stroke="#262626"/>
+</svg>
